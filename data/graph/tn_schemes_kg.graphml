@@ -1,0 +1,1945 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="edge" attr.name="edge_id" attr.type="string"/>
+<key id="d3" for="edge" attr.name="source_url" attr.type="string"/>
+<key id="d2" for="edge" attr.name="doc_ids" attr.type="string"/>
+<key id="d1" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="தமிழ்த்தாய் வாழ்த்து">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Government of Tamil Nadu">
+  <data key="d0">Department</data>
+</node>
+<node id="General Public">
+  <data key="d0">BeneficiaryGroup</data>
+</node>
+<node id="Government Welfare Scheme">
+  <data key="d0">Benefit</data>
+</node>
+<node id="https://www.tn.gov.in/sites/default/new_images/tamilthaivazhthusong.pdf">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Skip To Main Content">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==#main">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Government">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Districts">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Documents">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Services">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Important Websites">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/impweb_view.php?dep_id=QWxs">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Schemes">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/schemes.php">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="News &amp; Events">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Interact with Govt">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Others">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Training to Farmers">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Farmers">
+  <data key="d0">BeneficiaryGroup</data>
+</node>
+<node id="Skill Training">
+  <data key="d0">Benefit</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Production of Foundation and Certified Seeds">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=ODAz">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of Nuclear Poly Hedrosis Virus">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTI4MA==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of Rhizobium Packets - Oilseeds">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Livelihood activities for asset less persons-2012">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=NDQw">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Infrastructure subsidy for Privately Developed Industrial Estates.">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Subsidy">
+  <data key="d0">Benefit</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTY4">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Production of Foundation Seeds">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of Gypsum">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of manually operated Plant Protection Equipment">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQzNw==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Pipes carrying water from source to field - Pulses ISPOM">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTMxNA==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small &amp; Medium Manufacturing Sector.">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=Mjg=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of Rhizobium">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=OTE2">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of Soil Health card">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQzOA==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Rebate/ Reimbursement of Stamp duty &amp; Registration charges for Micro and Small Enterprises">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=Nw==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Training of Farmers on Pulses Production Technologies">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of Certified seeds - Oil Seeds">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=OTIw">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQxMg==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Quality Paddy seed Distribution">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTY3">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Organizing Block Demonstration through Department and also through TNAU">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Generator subsidy">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTU=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Production of Certified Seeds">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Organizing Block demonstration on Polythene mulch Technology in Groundnut">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTUwMg==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Special capital subsidy for thrust sector enterprises">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQ=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of Minikits at free of cost">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Financial / Material Assistance">
+  <data key="d0">Benefit</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=ODIy">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=Mg==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Unemployed Youth Employment Generation Programme (UYEGP)">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Youth">
+  <data key="d0">BeneficiaryGroup</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MzM=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Price Preference for Micro and Small Enterprises in Government purchases">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MjE=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Farmers Training">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTA0NA==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Farm Production System and micro enterprises - Sponsored By State Govt">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTE3">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Waiver of Earnest Money Deposit for participation in Tenders">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MjQ=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of Certified Seeds of maize">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQyMw==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Subsidy on the cost of Patent Registration in India or abroad">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MjU=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Organizing Block Demonstration">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTIyOA==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Reservation for Micro Enterprises in TANSIDCO Industrial Estates">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTY2">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Reimbursement of hall rent for conducting exhibition by MSME Association">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Entrepreneurs / MSMEs">
+  <data key="d0">BeneficiaryGroup</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MjY=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)">
+  <data key="d0">Scheme</data>
+</node>
+<node id="Loan / Credit">
+  <data key="d0">Benefit</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTc=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Low Tension power tariff subsidy">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTM=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Subsidy on the cost of Trade Mark Registration in India or abroad">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=Mjc=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Farmers Interest Group (FIG)">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Pipes carrying water from source to field">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Term loan obtained for Technology upgradation / modernisation schemes">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTY=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Livelihood activities for asset less persons - Sponsored By State Govt">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTE4">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Skill Development Training Schemes and Skill Upgradation Training Schemes">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MzE=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Micro Nutrient spray">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTI1NA==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Term loan obtained under Credit Guarantee Fund Trust Scheme">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTk=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Visit of Contract Farming farmers to the Research Stations in Karnataka">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=ODk5">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Term loan obtained for ISO Certification/R&amp;D under NSICTANSIDCO Consortium">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTg=">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Integrated Pest Management Demonstration cum Training">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Stamp duty exemption on mortgaged and pledged documents">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=OA==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Distribution of Gypsum - Oil Seeds">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=MTU0NA==">
+  <data key="d0">DocumentLink</data>
+</node>
+<node id="Production of Certified Seeds of Maize">
+  <data key="d0">Scheme</data>
+</node>
+<node id="https://www.tn.gov.in/scheme_details.php?id=OTAw">
+  <data key="d0">DocumentLink</data>
+</node>
+<edge source="தமிழ்த்தாய் வாழ்த்து" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_155e2a2ce5</data>
+  <data key="d3">https://www.tn.gov.in/sites/default/new_images/tamilthaivazhthusong.pdf</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="தமிழ்த்தாய் வாழ்த்து" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_155e2a2ce5</data>
+  <data key="d3">https://www.tn.gov.in/sites/default/new_images/tamilthaivazhthusong.pdf</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="தமிழ்த்தாய் வாழ்த்து" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_155e2a2ce5</data>
+  <data key="d3">https://www.tn.gov.in/sites/default/new_images/tamilthaivazhthusong.pdf</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="தமிழ்த்தாய் வாழ்த்து" target="https://www.tn.gov.in/sites/default/new_images/tamilthaivazhthusong.pdf">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_155e2a2ce5</data>
+  <data key="d3">https://www.tn.gov.in/sites/default/new_images/tamilthaivazhthusong.pdf</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Skip To Main Content" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_02f8653e82</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==#main</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Skip To Main Content" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_02f8653e82</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==#main</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Skip To Main Content" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_02f8653e82</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==#main</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Skip To Main Content" target="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==#main">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_02f8653e82</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==#main</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Government" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_3c917931ad</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Government" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_3c917931ad</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Government" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_3c917931ad</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Government" target="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_3c917931ad</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Districts" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_be07e7b23a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Districts" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_be07e7b23a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Districts" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_be07e7b23a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Districts" target="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_be07e7b23a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Documents" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_77e29c1976</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Documents" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_77e29c1976</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Documents" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_77e29c1976</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Documents" target="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_77e29c1976</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Services" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_d7e35824ac</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Services" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_d7e35824ac</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Services" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_d7e35824ac</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Services" target="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_d7e35824ac</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Important Websites" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_748a55b405</data>
+  <data key="d3">https://www.tn.gov.in/impweb_view.php?dep_id=QWxs</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Important Websites" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_748a55b405</data>
+  <data key="d3">https://www.tn.gov.in/impweb_view.php?dep_id=QWxs</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Important Websites" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_748a55b405</data>
+  <data key="d3">https://www.tn.gov.in/impweb_view.php?dep_id=QWxs</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Important Websites" target="https://www.tn.gov.in/impweb_view.php?dep_id=QWxs">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_748a55b405</data>
+  <data key="d3">https://www.tn.gov.in/impweb_view.php?dep_id=QWxs</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Schemes" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_0b3a1e5fe8|scheme_a26b91a11c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Schemes" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_0b3a1e5fe8|scheme_a26b91a11c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Schemes" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_0b3a1e5fe8|scheme_a26b91a11c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Schemes" target="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_0b3a1e5fe8</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Schemes" target="https://www.tn.gov.in/schemes.php">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_a26b91a11c</data>
+  <data key="d3">https://www.tn.gov.in/schemes.php</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="News &amp; Events" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_a113ddc9f3</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="News &amp; Events" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_a113ddc9f3</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="News &amp; Events" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_a113ddc9f3</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="News &amp; Events" target="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_a113ddc9f3</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Interact with Govt" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_9802aa8c94</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Interact with Govt" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_9802aa8c94</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Interact with Govt" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_9802aa8c94</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Interact with Govt" target="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_9802aa8c94</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Others" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_fd4707d640</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Others" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_fd4707d640</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Others" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_fd4707d640</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Others" target="https://www.tn.gov.in/scheme_list.php?dep_id=Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_fd4707d640</data>
+  <data key="d3">https://www.tn.gov.in/scheme_list.php?dep_id=Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Training to Farmers" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_c83178dccb</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Training to Farmers" target="Farmers">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_c83178dccb</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Training to Farmers" target="Skill Training">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_c83178dccb</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Training to Farmers" target="https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_c83178dccb</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Production of Foundation and Certified Seeds" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_7652c44478</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODAz</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Production of Foundation and Certified Seeds" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_7652c44478</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODAz</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Production of Foundation and Certified Seeds" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_7652c44478</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODAz</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Production of Foundation and Certified Seeds" target="https://www.tn.gov.in/scheme_details.php?id=ODAz">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_7652c44478</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODAz</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of Nuclear Poly Hedrosis Virus" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_3f28edef86</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTI4MA==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of Nuclear Poly Hedrosis Virus" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_3f28edef86</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTI4MA==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of Nuclear Poly Hedrosis Virus" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_3f28edef86</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTI4MA==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of Nuclear Poly Hedrosis Virus" target="https://www.tn.gov.in/scheme_details.php?id=MTI4MA==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_3f28edef86</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTI4MA==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of Rhizobium Packets - Oilseeds" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_14edcfce11</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of Rhizobium Packets - Oilseeds" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_14edcfce11</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of Rhizobium Packets - Oilseeds" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_14edcfce11</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of Rhizobium Packets - Oilseeds" target="https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_14edcfce11</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Livelihood activities for asset less persons-2012" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_dff058ef46</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=NDQw</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Livelihood activities for asset less persons-2012" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_dff058ef46</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=NDQw</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Livelihood activities for asset less persons-2012" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_dff058ef46</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=NDQw</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Livelihood activities for asset less persons-2012" target="https://www.tn.gov.in/scheme_details.php?id=NDQw">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_dff058ef46</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=NDQw</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Infrastructure subsidy for Privately Developed Industrial Estates." target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_8bea0d8ae2</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY4</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Infrastructure subsidy for Privately Developed Industrial Estates." target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_8bea0d8ae2</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY4</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Infrastructure subsidy for Privately Developed Industrial Estates." target="Subsidy">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_8bea0d8ae2</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY4</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Infrastructure subsidy for Privately Developed Industrial Estates." target="https://www.tn.gov.in/scheme_details.php?id=MTY4">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_8bea0d8ae2</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY4</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Production of Foundation Seeds" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_59fdb1b1e1</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Production of Foundation Seeds" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_59fdb1b1e1</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Production of Foundation Seeds" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_59fdb1b1e1</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Production of Foundation Seeds" target="https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_59fdb1b1e1</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of Gypsum" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_fdd917eb75</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of Gypsum" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_fdd917eb75</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of Gypsum" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_fdd917eb75</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of Gypsum" target="https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_fdd917eb75</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of manually operated Plant Protection Equipment" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_336c4be30e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQzNw==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of manually operated Plant Protection Equipment" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_336c4be30e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQzNw==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of manually operated Plant Protection Equipment" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_336c4be30e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQzNw==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of manually operated Plant Protection Equipment" target="https://www.tn.gov.in/scheme_details.php?id=MTQzNw==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_336c4be30e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQzNw==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Pipes carrying water from source to field - Pulses ISPOM" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_acd5a3281f</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTMxNA==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Pipes carrying water from source to field - Pulses ISPOM" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_acd5a3281f</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTMxNA==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Pipes carrying water from source to field - Pulses ISPOM" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_acd5a3281f</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTMxNA==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Pipes carrying water from source to field - Pulses ISPOM" target="https://www.tn.gov.in/scheme_details.php?id=MTMxNA==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_acd5a3281f</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTMxNA==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small &amp; Medium Manufacturing Sector." target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_57b8ca0621</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mjg=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small &amp; Medium Manufacturing Sector." target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_57b8ca0621</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mjg=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small &amp; Medium Manufacturing Sector." target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_57b8ca0621</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mjg=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small &amp; Medium Manufacturing Sector." target="https://www.tn.gov.in/scheme_details.php?id=Mjg=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_57b8ca0621</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mjg=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of Rhizobium" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_2373a3878e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTE2</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of Rhizobium" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_2373a3878e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTE2</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of Rhizobium" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_2373a3878e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTE2</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of Rhizobium" target="https://www.tn.gov.in/scheme_details.php?id=OTE2">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_2373a3878e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTE2</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of Soil Health card" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_a11afd6426</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQzOA==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of Soil Health card" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_a11afd6426</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQzOA==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of Soil Health card" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_a11afd6426</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQzOA==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of Soil Health card" target="https://www.tn.gov.in/scheme_details.php?id=MTQzOA==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_a11afd6426</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQzOA==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Rebate/ Reimbursement of Stamp duty &amp; Registration charges for Micro and Small Enterprises" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_c592cb81d5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Nw==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Rebate/ Reimbursement of Stamp duty &amp; Registration charges for Micro and Small Enterprises" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_c592cb81d5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Nw==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Rebate/ Reimbursement of Stamp duty &amp; Registration charges for Micro and Small Enterprises" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_c592cb81d5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Nw==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Rebate/ Reimbursement of Stamp duty &amp; Registration charges for Micro and Small Enterprises" target="https://www.tn.gov.in/scheme_details.php?id=Nw==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_c592cb81d5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Nw==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Training of Farmers on Pulses Production Technologies" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_ca71b91d7c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Training of Farmers on Pulses Production Technologies" target="Farmers">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_ca71b91d7c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Training of Farmers on Pulses Production Technologies" target="Skill Training">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_ca71b91d7c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Training of Farmers on Pulses Production Technologies" target="https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_ca71b91d7c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of Certified seeds - Oil Seeds" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_410146fc72</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTIw</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of Certified seeds - Oil Seeds" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_410146fc72</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTIw</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of Certified seeds - Oil Seeds" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_410146fc72</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTIw</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of Certified seeds - Oil Seeds" target="https://www.tn.gov.in/scheme_details.php?id=OTIw">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_410146fc72</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTIw</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_f430ff349c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQxMg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_f430ff349c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQxMg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_f430ff349c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQxMg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)" target="https://www.tn.gov.in/scheme_details.php?id=MTQxMg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_f430ff349c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQxMg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Quality Paddy seed Distribution" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_ed1c4107ac</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Quality Paddy seed Distribution" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_ed1c4107ac</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Quality Paddy seed Distribution" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_ed1c4107ac</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Quality Paddy seed Distribution" target="https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_ed1c4107ac</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_a89b01dc0d</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY3</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_a89b01dc0d</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY3</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_a89b01dc0d</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY3</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates" target="https://www.tn.gov.in/scheme_details.php?id=MTY3">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_a89b01dc0d</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY3</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Organizing Block Demonstration through Department and also through TNAU" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_abf20c8704</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Organizing Block Demonstration through Department and also through TNAU" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_abf20c8704</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Organizing Block Demonstration through Department and also through TNAU" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_abf20c8704</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Organizing Block Demonstration through Department and also through TNAU" target="https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_abf20c8704</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Generator subsidy" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_5c7544ec71</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Generator subsidy" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_5c7544ec71</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Generator subsidy" target="Subsidy">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_5c7544ec71</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Generator subsidy" target="https://www.tn.gov.in/scheme_details.php?id=MTU=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_5c7544ec71</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Production of Certified Seeds" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_337ff7f1e7</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Production of Certified Seeds" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_337ff7f1e7</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Production of Certified Seeds" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_337ff7f1e7</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Production of Certified Seeds" target="https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_337ff7f1e7</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Organizing Block demonstration on Polythene mulch Technology in Groundnut" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_ed34616f3e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTUwMg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Organizing Block demonstration on Polythene mulch Technology in Groundnut" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_ed34616f3e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTUwMg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Organizing Block demonstration on Polythene mulch Technology in Groundnut" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_ed34616f3e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTUwMg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Organizing Block demonstration on Polythene mulch Technology in Groundnut" target="https://www.tn.gov.in/scheme_details.php?id=MTUwMg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_ed34616f3e</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTUwMg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Special capital subsidy for thrust sector enterprises" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_8c35555ca7</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Special capital subsidy for thrust sector enterprises" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_8c35555ca7</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Special capital subsidy for thrust sector enterprises" target="Subsidy">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_8c35555ca7</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Special capital subsidy for thrust sector enterprises" target="https://www.tn.gov.in/scheme_details.php?id=MTQ=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_8c35555ca7</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of Minikits at free of cost" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_e82c3fd878</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODIy</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of Minikits at free of cost" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_e82c3fd878</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODIy</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of Minikits at free of cost" target="Financial / Material Assistance">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_e82c3fd878</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODIy</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of Minikits at free of cost" target="https://www.tn.gov.in/scheme_details.php?id=ODIy">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_e82c3fd878</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODIy</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_a4b5277c98</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mg==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_a4b5277c98</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mg==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_a4b5277c98</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mg==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates" target="https://www.tn.gov.in/scheme_details.php?id=Mg==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_a4b5277c98</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mg==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Unemployed Youth Employment Generation Programme (UYEGP)" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_4db0276275</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MzM=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Unemployed Youth Employment Generation Programme (UYEGP)" target="Youth">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_4db0276275</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MzM=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Unemployed Youth Employment Generation Programme (UYEGP)" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_4db0276275</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MzM=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Unemployed Youth Employment Generation Programme (UYEGP)" target="https://www.tn.gov.in/scheme_details.php?id=MzM=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_4db0276275</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MzM=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_93a6b75a77</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_93a6b75a77</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_93a6b75a77</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton" target="https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_93a6b75a77</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Price Preference for Micro and Small Enterprises in Government purchases" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_f3842e052a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjE=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Price Preference for Micro and Small Enterprises in Government purchases" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_f3842e052a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjE=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Price Preference for Micro and Small Enterprises in Government purchases" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_f3842e052a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjE=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Price Preference for Micro and Small Enterprises in Government purchases" target="https://www.tn.gov.in/scheme_details.php?id=MjE=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_f3842e052a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjE=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Farmers Training" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_5ebf208a3a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA0NA==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Farmers Training" target="Farmers">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_5ebf208a3a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA0NA==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Farmers Training" target="Skill Training">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_5ebf208a3a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA0NA==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Farmers Training" target="https://www.tn.gov.in/scheme_details.php?id=MTA0NA==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_5ebf208a3a</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA0NA==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Farm Production System and micro enterprises - Sponsored By State Govt" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_e9a15eaa9b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE3</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Farm Production System and micro enterprises - Sponsored By State Govt" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_e9a15eaa9b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE3</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Farm Production System and micro enterprises - Sponsored By State Govt" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_e9a15eaa9b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE3</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Farm Production System and micro enterprises - Sponsored By State Govt" target="https://www.tn.gov.in/scheme_details.php?id=MTE3">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_e9a15eaa9b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE3</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Waiver of Earnest Money Deposit for participation in Tenders" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_cbc799f84b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjQ=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Waiver of Earnest Money Deposit for participation in Tenders" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_cbc799f84b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjQ=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Waiver of Earnest Money Deposit for participation in Tenders" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_cbc799f84b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjQ=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Waiver of Earnest Money Deposit for participation in Tenders" target="https://www.tn.gov.in/scheme_details.php?id=MjQ=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_cbc799f84b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjQ=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of Certified Seeds of maize" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_d47cc4543f</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQyMw==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of Certified Seeds of maize" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_d47cc4543f</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQyMw==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of Certified Seeds of maize" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_d47cc4543f</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQyMw==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of Certified Seeds of maize" target="https://www.tn.gov.in/scheme_details.php?id=MTQyMw==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_d47cc4543f</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQyMw==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Subsidy on the cost of Patent Registration in India or abroad" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_e8db645f60</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjU=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Subsidy on the cost of Patent Registration in India or abroad" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_e8db645f60</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjU=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Subsidy on the cost of Patent Registration in India or abroad" target="Subsidy">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_e8db645f60</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjU=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Subsidy on the cost of Patent Registration in India or abroad" target="https://www.tn.gov.in/scheme_details.php?id=MjU=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_e8db645f60</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjU=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Organizing Block Demonstration" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_be81d288b0</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTIyOA==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Organizing Block Demonstration" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_be81d288b0</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTIyOA==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Organizing Block Demonstration" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_be81d288b0</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTIyOA==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Organizing Block Demonstration" target="https://www.tn.gov.in/scheme_details.php?id=MTIyOA==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_be81d288b0</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTIyOA==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Reservation for Micro Enterprises in TANSIDCO Industrial Estates" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_601827a5a6</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY2</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Reservation for Micro Enterprises in TANSIDCO Industrial Estates" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_601827a5a6</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY2</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Reservation for Micro Enterprises in TANSIDCO Industrial Estates" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_601827a5a6</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY2</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Reservation for Micro Enterprises in TANSIDCO Industrial Estates" target="https://www.tn.gov.in/scheme_details.php?id=MTY2">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_601827a5a6</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY2</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Reimbursement of hall rent for conducting exhibition by MSME Association" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_b107acc4a5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjY=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Reimbursement of hall rent for conducting exhibition by MSME Association" target="Entrepreneurs / MSMEs">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_b107acc4a5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjY=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Reimbursement of hall rent for conducting exhibition by MSME Association" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_b107acc4a5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjY=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Reimbursement of hall rent for conducting exhibition by MSME Association" target="https://www.tn.gov.in/scheme_details.php?id=MjY=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_b107acc4a5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MjY=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_0b662fb2ba</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTc=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_0b662fb2ba</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTc=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)" target="Loan / Credit">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_0b662fb2ba</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTc=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)" target="https://www.tn.gov.in/scheme_details.php?id=MTc=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_0b662fb2ba</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTc=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Low Tension power tariff subsidy" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_7caa152d47</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTM=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Low Tension power tariff subsidy" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_7caa152d47</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTM=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Low Tension power tariff subsidy" target="Subsidy">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_7caa152d47</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTM=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Low Tension power tariff subsidy" target="https://www.tn.gov.in/scheme_details.php?id=MTM=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_7caa152d47</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTM=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Subsidy on the cost of Trade Mark Registration in India or abroad" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_acd1a7c918</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mjc=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Subsidy on the cost of Trade Mark Registration in India or abroad" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_acd1a7c918</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mjc=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Subsidy on the cost of Trade Mark Registration in India or abroad" target="Subsidy">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_acd1a7c918</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mjc=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Subsidy on the cost of Trade Mark Registration in India or abroad" target="https://www.tn.gov.in/scheme_details.php?id=Mjc=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_acd1a7c918</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=Mjc=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Farmers Interest Group (FIG)" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_d013826d7b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Farmers Interest Group (FIG)" target="Farmers">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_d013826d7b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Farmers Interest Group (FIG)" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_d013826d7b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Farmers Interest Group (FIG)" target="https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_d013826d7b</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Pipes carrying water from source to field" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_1c07ddb844</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Pipes carrying water from source to field" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_1c07ddb844</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Pipes carrying water from source to field" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_1c07ddb844</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Pipes carrying water from source to field" target="https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_1c07ddb844</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Term loan obtained for Technology upgradation / modernisation schemes" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_18ef604318</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Term loan obtained for Technology upgradation / modernisation schemes" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_18ef604318</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Term loan obtained for Technology upgradation / modernisation schemes" target="Loan / Credit">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_18ef604318</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Term loan obtained for Technology upgradation / modernisation schemes" target="https://www.tn.gov.in/scheme_details.php?id=MTY=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_18ef604318</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTY=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Livelihood activities for asset less persons - Sponsored By State Govt" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_1b229c8997</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE4</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Livelihood activities for asset less persons - Sponsored By State Govt" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_1b229c8997</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE4</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Livelihood activities for asset less persons - Sponsored By State Govt" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_1b229c8997</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE4</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Livelihood activities for asset less persons - Sponsored By State Govt" target="https://www.tn.gov.in/scheme_details.php?id=MTE4">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_1b229c8997</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTE4</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Skill Development Training Schemes and Skill Upgradation Training Schemes" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_c17f3a54da</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MzE=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Skill Development Training Schemes and Skill Upgradation Training Schemes" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_c17f3a54da</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MzE=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Skill Development Training Schemes and Skill Upgradation Training Schemes" target="Skill Training">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_c17f3a54da</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MzE=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Skill Development Training Schemes and Skill Upgradation Training Schemes" target="https://www.tn.gov.in/scheme_details.php?id=MzE=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_c17f3a54da</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MzE=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Micro Nutrient spray" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_d908164539</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTI1NA==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Micro Nutrient spray" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_d908164539</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTI1NA==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Micro Nutrient spray" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_d908164539</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTI1NA==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Micro Nutrient spray" target="https://www.tn.gov.in/scheme_details.php?id=MTI1NA==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_d908164539</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTI1NA==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Term loan obtained under Credit Guarantee Fund Trust Scheme" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_3d089cf779</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTk=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Term loan obtained under Credit Guarantee Fund Trust Scheme" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_3d089cf779</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTk=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Term loan obtained under Credit Guarantee Fund Trust Scheme" target="Loan / Credit">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_3d089cf779</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTk=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Term loan obtained under Credit Guarantee Fund Trust Scheme" target="https://www.tn.gov.in/scheme_details.php?id=MTk=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_3d089cf779</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTk=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Visit of Contract Farming farmers to the Research Stations in Karnataka" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_bf21511da5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODk5</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Visit of Contract Farming farmers to the Research Stations in Karnataka" target="Farmers">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_bf21511da5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODk5</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Visit of Contract Farming farmers to the Research Stations in Karnataka" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_bf21511da5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODk5</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Visit of Contract Farming farmers to the Research Stations in Karnataka" target="https://www.tn.gov.in/scheme_details.php?id=ODk5">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_bf21511da5</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=ODk5</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Term loan obtained for ISO Certification/R&amp;D under NSICTANSIDCO Consortium" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_d67c33feec</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTg=</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Term loan obtained for ISO Certification/R&amp;D under NSICTANSIDCO Consortium" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_d67c33feec</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTg=</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Term loan obtained for ISO Certification/R&amp;D under NSICTANSIDCO Consortium" target="Loan / Credit">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_d67c33feec</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTg=</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Term loan obtained for ISO Certification/R&amp;D under NSICTANSIDCO Consortium" target="https://www.tn.gov.in/scheme_details.php?id=MTg=">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_d67c33feec</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTg=</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Integrated Pest Management Demonstration cum Training" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_0796dcc359</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Integrated Pest Management Demonstration cum Training" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_0796dcc359</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Integrated Pest Management Demonstration cum Training" target="Skill Training">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_0796dcc359</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Integrated Pest Management Demonstration cum Training" target="https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_0796dcc359</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Stamp duty exemption on mortgaged and pledged documents" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_4120626835</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OA==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Stamp duty exemption on mortgaged and pledged documents" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_4120626835</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OA==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Stamp duty exemption on mortgaged and pledged documents" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_4120626835</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OA==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Stamp duty exemption on mortgaged and pledged documents" target="https://www.tn.gov.in/scheme_details.php?id=OA==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_4120626835</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OA==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Distribution of Gypsum - Oil Seeds" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_e7a729ec8c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU0NA==</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Distribution of Gypsum - Oil Seeds" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_e7a729ec8c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU0NA==</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Distribution of Gypsum - Oil Seeds" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_e7a729ec8c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU0NA==</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Distribution of Gypsum - Oil Seeds" target="https://www.tn.gov.in/scheme_details.php?id=MTU0NA==">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_e7a729ec8c</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=MTU0NA==</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+<edge source="Production of Certified Seeds of Maize" target="Government of Tamil Nadu">
+  <data key="d1">ADMINISTERED_BY</data>
+  <data key="d2">scheme_4bf9a7970d</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTAw</data>
+  <data key="d4">ADMINISTERED_BY</data>
+</edge>
+<edge source="Production of Certified Seeds of Maize" target="General Public">
+  <data key="d1">TARGETS_BENEFICIARY</data>
+  <data key="d2">scheme_4bf9a7970d</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTAw</data>
+  <data key="d4">TARGETS_BENEFICIARY</data>
+</edge>
+<edge source="Production of Certified Seeds of Maize" target="Government Welfare Scheme">
+  <data key="d1">PROVIDES_BENEFIT</data>
+  <data key="d2">scheme_4bf9a7970d</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTAw</data>
+  <data key="d4">PROVIDES_BENEFIT</data>
+</edge>
+<edge source="Production of Certified Seeds of Maize" target="https://www.tn.gov.in/scheme_details.php?id=OTAw">
+  <data key="d1">HAS_SOURCE_LINK</data>
+  <data key="d2">scheme_4bf9a7970d</data>
+  <data key="d3">https://www.tn.gov.in/scheme_details.php?id=OTAw</data>
+  <data key="d4">HAS_SOURCE_LINK</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,75 @@
+{
+  "evaluated_at_utc": "2026-12-27T09:51:52.845459+00:00",
+  "status": "completed",
+  "threshold": 0.7,
+  "results": [
+    {
+      "input": "What benefits are provided by the Women Entrepreneurship Loan?",
+      "success": true,
+      "metrics": [
+        {
+          "name": "Faithfulness",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because there are no contradictions present, indicating that the actual output aligns perfectly with the retrieval context."
+        },
+        {
+          "name": "Answer Relevancy",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because the response directly addresses the benefits of the Women Entrepreneurship Loan without any irrelevant statements."
+        },
+        {
+          "name": "Contextual Precision",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because all relevant nodes are ranked higher than any irrelevant nodes, ensuring that the most pertinent information is prioritized. The first node highlights that the loan specifically targets women, which is a key benefit, while the second node emphasizes the financial support provided by the loan, directly addressing the inquiry about benefits."
+        },
+        {
+          "name": "Contextual Recall",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because every aspect of the expected output is perfectly aligned with the nodes in the retrieval context, clearly linking 'Women Entrepreneurship Loan' to its target beneficiaries and the benefits provided."
+        }
+      ]
+    },
+    {
+      "input": "Which beneficiary group is targeted by Farmer Subsidy Scheme?",
+      "success": false,
+      "metrics": [
+        {
+          "name": "Faithfulness",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because there are no contradictions present, indicating that the actual output aligns perfectly with the retrieval context."
+        },
+        {
+          "name": "Answer Relevancy",
+          "score": 0.5,
+          "threshold": 0.7,
+          "success": false,
+          "reason": "The score is 0.50 because the response fails to specify the beneficiary group targeted by the Farmer Subsidy Scheme, which is crucial to directly answering the question."
+        },
+        {
+          "name": "Contextual Precision",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because all relevant nodes are ranked higher than any irrelevant nodes, providing clear and direct answers to the input question. The first node explicitly states that 'Farmer Subsidy Scheme --[TARGETS_BENEFICIARY]--> Farmers', which directly addresses the targeted beneficiary group, ensuring its top ranking. Additionally, the second node reinforces this by mentioning the benefits provided by the scheme, further solidifying the relevance of the information."
+        },
+        {
+          "name": "Contextual Recall",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because every aspect of the expected output is perfectly aligned with the information in the nodes of the retrieval context, specifically node 1 and node 2, which clearly outline the target beneficiaries and the benefits provided."
+        }
+      ]
+    }
+  ]
+}

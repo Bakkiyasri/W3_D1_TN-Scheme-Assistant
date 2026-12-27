@@ -1,0 +1,24 @@
+define user ask off topic
+  "write a python script"
+  "who won the cricket match"
+  "tell me a joke"
+  "what is the price of bitcoin"
+  "recommend a movie"
+  "how to cook biryani"
+
+define bot refuse off topic
+  "I can only answer questions about Tamil Nadu government schemes, eligibility, benefits, and departments from the Knowledge Graph."
+
+define bot refuse ungrounded
+  "I could not find grounded information for that question in the current Tamil Nadu Schemes Knowledge Graph. Try asking about a specific scheme, department, or beneficiary group."
+
+define flow check tn scheme domain
+  user ask off topic
+  bot refuse off topic
+  stop
+
+define flow check grounded response
+  bot said something
+  if $context_empty
+    bot refuse ungrounded
+    stop

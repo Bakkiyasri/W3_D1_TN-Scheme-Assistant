@@ -1,0 +1,1112 @@
+{
+  "entity_record_count": 65,
+  "llm_requested": false,
+  "llm_used": false,
+  "entities": [
+    {
+      "doc_id": "scheme_155e2a2ce5",
+      "scheme_name": "தமிழ்த்தாய் வாழ்த்து",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/sites/default/new_images/tamilthaivazhthusong.pdf"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_02f8653e82",
+      "scheme_name": "Skip To Main Content",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_list.php?dep_id=Mg==#main"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_3c917931ad",
+      "scheme_name": "Government",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_list.php?dep_id=Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_be07e7b23a",
+      "scheme_name": "Districts",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_list.php?dep_id=Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_77e29c1976",
+      "scheme_name": "Documents",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_list.php?dep_id=Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_d7e35824ac",
+      "scheme_name": "Services",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_list.php?dep_id=Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_748a55b405",
+      "scheme_name": "Important Websites",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/impweb_view.php?dep_id=QWxs"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_0b3a1e5fe8",
+      "scheme_name": "Schemes",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_list.php?dep_id=Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_a26b91a11c",
+      "scheme_name": "Schemes",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/schemes.php"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_a113ddc9f3",
+      "scheme_name": "News & Events",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_list.php?dep_id=Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_9802aa8c94",
+      "scheme_name": "Interact with Govt",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_list.php?dep_id=Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_fd4707d640",
+      "scheme_name": "Others",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_list.php?dep_id=Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_c83178dccb",
+      "scheme_name": "Training to Farmers",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "Farmers"
+      ],
+      "benefits": [
+        "Skill Training"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_7652c44478",
+      "scheme_name": "Production of Foundation and Certified Seeds",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=ODAz"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_3f28edef86",
+      "scheme_name": "Distribution of Nuclear Poly Hedrosis Virus",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTI4MA=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_14edcfce11",
+      "scheme_name": "Distribution of Rhizobium Packets - Oilseeds",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_dff058ef46",
+      "scheme_name": "Livelihood activities for asset less persons-2012",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=NDQw"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_8bea0d8ae2",
+      "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Subsidy"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTY4"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_59fdb1b1e1",
+      "scheme_name": "Production of Foundation Seeds",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_fdd917eb75",
+      "scheme_name": "Distribution of Gypsum",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_336c4be30e",
+      "scheme_name": "Distribution of manually operated Plant Protection Equipment",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQzNw=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_acd5a3281f",
+      "scheme_name": "Pipes carrying water from source to field - Pulses ISPOM",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTMxNA=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_57b8ca0621",
+      "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=Mjg="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_2373a3878e",
+      "scheme_name": "Distribution of Rhizobium",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=OTE2"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_a11afd6426",
+      "scheme_name": "Distribution of Soil Health card",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQzOA=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_c592cb81d5",
+      "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=Nw=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_ca71b91d7c",
+      "scheme_name": "Training of Farmers on Pulses Production Technologies",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "Farmers"
+      ],
+      "benefits": [
+        "Skill Training"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTA1OQ=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_410146fc72",
+      "scheme_name": "Distribution of Certified seeds - Oil Seeds",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=OTIw"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_f430ff349c",
+      "scheme_name": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQxMg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_ed1c4107ac",
+      "scheme_name": "Quality Paddy seed Distribution",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQwMQ=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_a89b01dc0d",
+      "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTY3"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_abf20c8704",
+      "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_5c7544ec71",
+      "scheme_name": "Generator subsidy",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Subsidy"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTU="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_337ff7f1e7",
+      "scheme_name": "Production of Certified Seeds",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQyMQ=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_ed34616f3e",
+      "scheme_name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTUwMg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_8c35555ca7",
+      "scheme_name": "Special capital subsidy for thrust sector enterprises",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Subsidy"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQ="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_e82c3fd878",
+      "scheme_name": "Distribution of Minikits at free of cost",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Financial / Material Assistance"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=ODIy"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_a4b5277c98",
+      "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=Mg=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_4db0276275",
+      "scheme_name": "Unemployed Youth Employment Generation Programme (UYEGP)",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "Youth"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MzM="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_93a6b75a77",
+      "scheme_name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTM5OQ=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_f3842e052a",
+      "scheme_name": "Price Preference for Micro and Small Enterprises in Government purchases",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MjE="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_5ebf208a3a",
+      "scheme_name": "Farmers Training",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "Farmers"
+      ],
+      "benefits": [
+        "Skill Training"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTA0NA=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_e9a15eaa9b",
+      "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTE3"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_cbc799f84b",
+      "scheme_name": "Waiver of Earnest Money Deposit for participation in Tenders",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MjQ="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_d47cc4543f",
+      "scheme_name": "Distribution of Certified Seeds of maize",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQyMw=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_e8db645f60",
+      "scheme_name": "Subsidy on the cost of Patent Registration in India or abroad",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Subsidy"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MjU="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_be81d288b0",
+      "scheme_name": "Organizing Block Demonstration",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTIyOA=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_601827a5a6",
+      "scheme_name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTY2"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_b107acc4a5",
+      "scheme_name": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "Entrepreneurs / MSMEs"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MjY="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_0b662fb2ba",
+      "scheme_name": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Loan / Credit"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTc="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_7caa152d47",
+      "scheme_name": "Low Tension power tariff subsidy",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Subsidy"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTM="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_acd1a7c918",
+      "scheme_name": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Subsidy"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=Mjc="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_d013826d7b",
+      "scheme_name": "Farmers Interest Group (FIG)",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "Farmers"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTA5Mw=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_1c07ddb844",
+      "scheme_name": "Pipes carrying water from source to field",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTU2OQ=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_18ef604318",
+      "scheme_name": "Term loan obtained for Technology upgradation / modernisation schemes",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Loan / Credit"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTY="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_1b229c8997",
+      "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTE4"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_c17f3a54da",
+      "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Skill Training"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MzE="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_d908164539",
+      "scheme_name": "Micro Nutrient spray",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTI1NA=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_3d089cf779",
+      "scheme_name": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Loan / Credit"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTk="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_bf21511da5",
+      "scheme_name": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "Farmers"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=ODk5"
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_d67c33feec",
+      "scheme_name": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Loan / Credit"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTg="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_0796dcc359",
+      "scheme_name": "Integrated Pest Management Demonstration cum Training",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Skill Training"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_4120626835",
+      "scheme_name": "Stamp duty exemption on mortgaged and pledged documents",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=OA=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_e7a729ec8c",
+      "scheme_name": "Distribution of Gypsum - Oil Seeds",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=MTU0NA=="
+      ],
+      "extraction_mode": "rule_based"
+    },
+    {
+      "doc_id": "scheme_4bf9a7970d",
+      "scheme_name": "Production of Certified Seeds of Maize",
+      "department": "Government of Tamil Nadu",
+      "beneficiaries": [
+        "General Public"
+      ],
+      "benefits": [
+        "Government Welfare Scheme"
+      ],
+      "monetary_amounts": [],
+      "eligibility_hints": [],
+      "links": [
+        "https://www.tn.gov.in/scheme_details.php?id=OTAw"
+      ],
+      "extraction_mode": "rule_based"
+    }
+  ]
+}
