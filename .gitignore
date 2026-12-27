@@ -184,13 +184,3 @@ cython_debug/
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
-
-# Scraped artifacts & logs
-data/raw/*.html
-data/raw/*.json
-data/processed/*.csv
-logs/
-*.log
-output/
-
-output/
