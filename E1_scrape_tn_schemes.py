@@ -205,7 +205,7 @@ def main() -> None:
 
     try:
         html, status_code, final_url = fetch_html(url, timeout=timeout)
-        
+
     except requests.RequestException as exc:
         RAW_DIR.mkdir(parents=True, exist_ok=True)
         error_report = {

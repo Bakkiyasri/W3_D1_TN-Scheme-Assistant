@@ -43,7 +43,11 @@ def build_triples(entities_payload: dict[str, Any]) -> list[KGTriple]:
         def add_triple(
             src: str, src_type: str, rel: str, dst: str, dst_type: str, url: str = ""
         ) -> None:
-            src_c, rel_c, dst_c = clean_node_label(src), clean_node_label(rel), clean_node_label(dst)
+            src_c, rel_c, dst_c = (
+                clean_node_label(src),
+                clean_node_label(rel),
+                clean_node_label(dst),
+            )
             if not (src_c and rel_c and dst_c):
                 return
             key = (src_c.lower(), rel_c, dst_c.lower(), doc_id)
@@ -63,7 +67,14 @@ def build_triples(entities_payload: dict[str, Any]) -> list[KGTriple]:
             )
 
         if department:
-            add_triple(scheme, "Scheme", "ADMINISTERED_BY", department, "Department", primary_link)
+            add_triple(
+                scheme,
+                "Scheme",
+                "ADMINISTERED_BY",
+                department,
+                "Department",
+                primary_link,
+            )
 
         for beneficiary in item.get("beneficiaries") or []:
             add_triple(
@@ -76,16 +87,32 @@ def build_triples(entities_payload: dict[str, Any]) -> list[KGTriple]:
             )
 
         for benefit in item.get("benefits") or []:
-            add_triple(scheme, "Scheme", "PROVIDES_BENEFIT", benefit, "Benefit", primary_link)
+            add_triple(
+                scheme, "Scheme", "PROVIDES_BENEFIT", benefit, "Benefit", primary_link
+            )
 
         for amount in item.get("monetary_amounts") or []:
             add_triple(scheme, "Scheme", "HAS_AMOUNT", amount, "Amount", primary_link)
 
         for hint in item.get("eligibility_hints") or []:
-            add_triple(scheme, "Scheme", "REQUIRES_ELIGIBILITY", hint, "Eligibility", primary_link)
+            add_triple(
+                scheme,
+                "Scheme",
+                "REQUIRES_ELIGIBILITY",
+                hint,
+                "Eligibility",
+                primary_link,
+            )
 
         if primary_link:
-            add_triple(scheme, "Scheme", "HAS_SOURCE_LINK", primary_link, "DocumentLink", primary_link)
+            add_triple(
+                scheme,
+                "Scheme",
+                "HAS_SOURCE_LINK",
+                primary_link,
+                "DocumentLink",
+                primary_link,
+            )
 
     return triples
 

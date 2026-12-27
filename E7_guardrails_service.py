@@ -83,27 +83,47 @@ class SchemeGuardrails:
             config = RailsConfig.from_path(str(self.config_dir))
             self._nemo_rails = LLMRails(config)
         except Exception as exc:
-            print(f"[WARN] NeMo Guardrails init skipped ({exc}). Using local rule rails.")
+            print(
+                f"[WARN] NeMo Guardrails init skipped ({exc}). Using local rule rails."
+            )
             self._nemo_rails = None
 
     def check_input(self, user_query: str) -> dict[str, Any]:
         text = (user_query or "").strip()
         if not text:
-            return {"allowed": False, "reason": "empty_query", "refusal": REFUSAL_UNGROUNDED}
+            return {
+                "allowed": False,
+                "reason": "empty_query",
+                "refusal": REFUSAL_UNGROUNDED,
+            }
 
         lowered = text.lower()
         for pattern in OFF_TOPIC_PATTERNS:
             if re.search(pattern, lowered):
-                return {"allowed": False, "reason": "off_topic", "refusal": REFUSAL_OFF_TOPIC}
+                return {
+                    "allowed": False,
+                    "reason": "off_topic",
+                    "refusal": REFUSAL_OFF_TOPIC,
+                }
 
         # Allow short greetings or queries that mention domain terms
-        if any(k in lowered for k in DOMAIN_KEYWORDS) or lowered in {"hi", "hello", "help"}:
+        if any(k in lowered for k in DOMAIN_KEYWORDS) or lowered in {
+            "hi",
+            "hello",
+            "help",
+        }:
             return {"allowed": True, "reason": "in_domain", "refusal": ""}
 
         # Conservative block if clearly unrelated
-        return {"allowed": False, "reason": "out_of_scope", "refusal": REFUSAL_OFF_TOPIC}
+        return {
+            "allowed": False,
+            "reason": "out_of_scope",
+            "refusal": REFUSAL_OFF_TOPIC,
+        }
 
-    def check_output(self, answer: str, triples: list[dict[str, Any]]) -> dict[str, Any]:
+    def check_output(
+        self, answer: str, triples: list[dict[str, Any]]
+    ) -> dict[str, Any]:
         if not triples:
             return {
                 "allowed": False,
@@ -161,7 +181,13 @@ if __name__ == "__main__":
         (
             "What subsidy schemes are available for farmers?",
             "Farmers can access subsidy schemes listed in the Knowledge Graph.",
-            [{"source": "Farmer Subsidy", "relation": "TARGETS_BENEFICIARY", "target": "Farmers"}],
+            [
+                {
+                    "source": "Farmer Subsidy",
+                    "relation": "TARGETS_BENEFICIARY",
+                    "target": "Farmers",
+                }
+            ],
         ),
     ]
     for q, a, t in tests:

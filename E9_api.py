@@ -38,9 +38,33 @@ def get_nx_graph():
 
 def extract_search_terms(query: str) -> list[str]:
     stop = {
-        "what", "which", "who", "where", "when", "how", "are", "the", "for",
-        "and", "with", "about", "tell", "me", "give", "list", "show", "tn",
-        "tamil", "nadu", "government", "scheme", "schemes", "is", "in", "of", "to",
+        "what",
+        "which",
+        "who",
+        "where",
+        "when",
+        "how",
+        "are",
+        "the",
+        "for",
+        "and",
+        "with",
+        "about",
+        "tell",
+        "me",
+        "give",
+        "list",
+        "show",
+        "tn",
+        "tamil",
+        "nadu",
+        "government",
+        "scheme",
+        "schemes",
+        "is",
+        "in",
+        "of",
+        "to",
     }
     words = [w.strip("?.!,;:\"'()").lower() for w in query.split()]
     keywords = [w for w in words if len(w) >= 3 and w not in stop]
@@ -69,7 +93,11 @@ def retrieve_triples(
             rows = query_graph(get_nx_graph(), term, limit=limit)
 
         for r in rows:
-            key = (str(r.get("source", "")), str(r.get("relation", "")), str(r.get("target", "")))
+            key = (
+                str(r.get("source", "")),
+                str(r.get("relation", "")),
+                str(r.get("target", "")),
+            )
             if key not in seen:
                 seen.add(key)
                 collected.append(r)
@@ -175,7 +203,9 @@ def chat(req: ChatRequest) -> ChatResponse:
             triples=[],
         )
 
-    triples, backend_used = retrieve_triples(req.query, backend=req.backend, limit=req.limit)
+    triples, backend_used = retrieve_triples(
+        req.query, backend=req.backend, limit=req.limit
+    )
     draft_answer = generate_grounded_answer(req.query, triples)
     validation = guardrails.validate_turn(req.query, draft_answer, triples)
 

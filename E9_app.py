@@ -80,7 +80,9 @@ with st.sidebar:
     backend = st.radio(
         "Knowledge Graph Backend",
         options=["networkx", "neo4j"],
-        format_func=lambda x: "NetworkX (Local / Offline)" if x == "networkx" else "Neo4j AuraDB",
+        format_func=lambda x: (
+            "NetworkX (Local / Offline)" if x == "networkx" else "Neo4j AuraDB"
+        ),
     )
     limit = st.slider("Max KG triples per answer", min_value=4, max_value=24, value=10)
     st.caption(f"API Endpoint: `{API_URL}`")
@@ -129,7 +131,13 @@ def render_subgraph(triples: list[dict[str, Any]]) -> None:
         for n in g.nodes()
     ]
     nx.draw_networkx_nodes(
-        g, pos, node_color=colors, node_size=900, edgecolors="#064E3B", linewidths=1.5, ax=ax
+        g,
+        pos,
+        node_color=colors,
+        node_size=900,
+        edgecolors="#064E3B",
+        linewidths=1.5,
+        ax=ax,
     )
     nx.draw_networkx_edges(
         g, pos, edge_color="#047857", arrows=True, arrowsize=14, width=1.4, ax=ax
@@ -193,7 +201,9 @@ for msg in st.session_state.messages:
         if msg["role"] == "assistant":
             render_source_expander(msg.get("meta", {}))
 
-if prompt := st.chat_input("Ask about Tamil Nadu schemes (e.g., What subsidy schemes help farmers?)"):
+if prompt := st.chat_input(
+    "Ask about Tamil Nadu schemes (e.g., What subsidy schemes help farmers?)"
+):
     st.session_state.messages.append({"role": "user", "content": prompt})
     with st.chat_message("user"):
         st.markdown(prompt)

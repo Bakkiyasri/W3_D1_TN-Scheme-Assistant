@@ -22,7 +22,10 @@ BENEFICIARY_PATTERNS: list[tuple[str, str]] = [
     (r"\bdifferently[- ]abled\b|\bdisabled\b|\bpwd\b", "Differently Abled"),
     (r"\bfishermen\b|\bfisherfolk\b", "Fisherfolk"),
     (r"\byouth\b|\bunemployed\b|\bjob seeker(s)?\b", "Youth"),
-    (r"\bmsme\b|\bentrepreneur(s)?\b|\bbusiness(es)?\b|\bweaver(s)?\b", "Entrepreneurs / MSMEs"),
+    (
+        r"\bmsme\b|\bentrepreneur(s)?\b|\bbusiness(es)?\b|\bweaver(s)?\b",
+        "Entrepreneurs / MSMEs",
+    ),
     (r"\bfamil(y|ies)\b|\bhousehold(s)?\b|\bbpl\b|\bpoor\b", "Low-Income Families"),
 ]
 
@@ -32,7 +35,10 @@ BENEFIT_PATTERNS: list[tuple[str, str]] = [
     (r"\bpension(s)?\b", "Pension"),
     (r"\bscholarship(s)?\b|\bstipend\b", "Scholarship / Stipend"),
     (r"\binsurance\b", "Insurance"),
-    (r"\bfree\b|\bgrant(s)?\b|\bassistance\b|\baid\b", "Financial / Material Assistance"),
+    (
+        r"\bfree\b|\bgrant(s)?\b|\bassistance\b|\baid\b",
+        "Financial / Material Assistance",
+    ),
     (r"\btraining\b|\bskill\b", "Skill Training"),
     (r"\bhousing\b|\bhouse\b|\bpatta\b", "Housing / Land Benefit"),
 ]
@@ -42,17 +48,23 @@ def extract_entities_rule_based(doc: dict[str, Any]) -> dict[str, Any]:
     blob = f"{doc.get('title', '')} {doc.get('details', '')}".lower()
 
     beneficiaries = [
-        label for pattern, label in BENEFICIARY_PATTERNS if re.search(pattern, blob, flags=re.I)
+        label
+        for pattern, label in BENEFICIARY_PATTERNS
+        if re.search(pattern, blob, flags=re.I)
     ]
     benefits = [
-        label for pattern, label in BENEFIT_PATTERNS if re.search(pattern, blob, flags=re.I)
+        label
+        for pattern, label in BENEFIT_PATTERNS
+        if re.search(pattern, blob, flags=re.I)
     ]
 
     # Extract explicit rupee amounts if present
     amounts = sorted(
         set(
             m.group(0).strip()
-            for m in re.finditer(r"(?:rs\.?|₹|inr)\s?[\d,]+(?:\.\d{1,2})?", blob, flags=re.I)
+            for m in re.finditer(
+                r"(?:rs\.?|₹|inr)\s?[\d,]+(?:\.\d{1,2})?", blob, flags=re.I
+            )
         )
     )
 
@@ -95,7 +107,10 @@ def extract_entities_llm(doc: dict[str, Any], model: str) -> dict[str, Any]:
         temperature=0,
         response_format={"type": "json_object"},
         messages=[
-            {"role": "system", "content": "You are a precise Knowledge Graph entity extractor."},
+            {
+                "role": "system",
+                "content": "You are a precise Knowledge Graph entity extractor.",
+            },
             {"role": "user", "content": prompt},
         ],
     )
@@ -125,7 +140,9 @@ def run_entity_extraction(
 
     payload = json.loads(docs_path.read_text(encoding="utf-8"))
     docs = payload.get("documents", [])
-    api_key_ready = bool(os.getenv("OPENAI_API_KEY") and "your_" not in os.getenv("OPENAI_API_KEY", ""))
+    api_key_ready = bool(
+        os.getenv("OPENAI_API_KEY") and "your_" not in os.getenv("OPENAI_API_KEY", "")
+    )
     model = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
 
     extracted: list[dict[str, Any]] = []
@@ -135,7 +152,9 @@ def run_entity_extraction(
                 extracted.append(extract_entities_llm(doc, model=model))
                 continue
             except Exception as exc:
-                print(f"[WARN] LLM extraction failed for {doc['doc_id']}: {exc}. Falling back to rules.")
+                print(
+                    f"[WARN] LLM extraction failed for {doc['doc_id']}: {exc}. Falling back to rules."
+                )
         extracted.append(extract_entities_rule_based(doc))
 
     out_path.parent.mkdir(parents=True, exist_ok=True)

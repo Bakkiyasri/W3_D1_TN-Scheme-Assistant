@@ -51,10 +51,13 @@ def export_graph(graph: nx.DiGraph) -> tuple[Path, Path]:
         "edge_count": graph.number_of_edges(),
         "nodes": [{"id": n, **attrs} for n, attrs in graph.nodes(data=True)],
         "edges": [
-            {"source": u, "target": v, **attrs} for u, v, attrs in graph.edges(data=True)
+            {"source": u, "target": v, **attrs}
+            for u, v, attrs in graph.edges(data=True)
         ],
     }
-    JSON_EXPORT_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    JSON_EXPORT_PATH.write_text(
+        json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
     return JSON_EXPORT_PATH, GRAPHML_EXPORT_PATH
 
 
@@ -63,7 +66,11 @@ def query_graph(graph: nx.DiGraph, term: str, limit: int = 20) -> list[dict[str,
     matches: list[dict[str, Any]] = []
     for u, v, attrs in graph.edges(data=True):
         rel = str(attrs.get("relation", ""))
-        if needle in str(u).lower() or needle in str(v).lower() or needle in rel.lower():
+        if (
+            needle in str(u).lower()
+            or needle in str(v).lower()
+            or needle in rel.lower()
+        ):
             matches.append(
                 {
                     "source": u,

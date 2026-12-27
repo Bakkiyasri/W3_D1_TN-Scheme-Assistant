@@ -39,7 +39,9 @@ SAMPLE_TEST_CASES: list[dict[str, Any]] = [
 ]
 
 
-def run_deepeval(test_cases: list[dict[str, Any]] = SAMPLE_TEST_CASES) -> dict[str, Any]:
+def run_deepeval(
+    test_cases: list[dict[str, Any]] = SAMPLE_TEST_CASES,
+) -> dict[str, Any]:
     api_key = os.getenv("OPENAI_API_KEY", "")
     EVAL_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -78,10 +80,18 @@ def run_deepeval(test_cases: list[dict[str, Any]] = SAMPLE_TEST_CASES) -> dict[s
     ]
 
     metrics = [
-        FaithfulnessMetric(threshold=THRESHOLD, model=os.getenv("OPENAI_MODEL", "gpt-4o-mini")),
-        AnswerRelevancyMetric(threshold=THRESHOLD, model=os.getenv("OPENAI_MODEL", "gpt-4o-mini")),
-        ContextualPrecisionMetric(threshold=THRESHOLD, model=os.getenv("OPENAI_MODEL", "gpt-4o-mini")),
-        ContextualRecallMetric(threshold=THRESHOLD, model=os.getenv("OPENAI_MODEL", "gpt-4o-mini")),
+        FaithfulnessMetric(
+            threshold=THRESHOLD, model=os.getenv("OPENAI_MODEL", "gpt-4o-mini")
+        ),
+        AnswerRelevancyMetric(
+            threshold=THRESHOLD, model=os.getenv("OPENAI_MODEL", "gpt-4o-mini")
+        ),
+        ContextualPrecisionMetric(
+            threshold=THRESHOLD, model=os.getenv("OPENAI_MODEL", "gpt-4o-mini")
+        ),
+        ContextualRecallMetric(
+            threshold=THRESHOLD, model=os.getenv("OPENAI_MODEL", "gpt-4o-mini")
+        ),
     ]
 
     results = evaluate(test_cases=llm_cases, metrics=metrics)
@@ -111,7 +121,9 @@ def run_deepeval(test_cases: list[dict[str, Any]] = SAMPLE_TEST_CASES) -> dict[s
         "threshold": THRESHOLD,
         "results": summary_rows,
     }
-    REPORT_PATH.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
+    REPORT_PATH.write_text(
+        json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
     print(f"[OK] DeepEval complete -> {REPORT_PATH}")
     return report
 

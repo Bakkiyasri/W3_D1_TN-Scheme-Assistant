@@ -33,7 +33,9 @@ def get_neo4j_config() -> tuple[str, str, str, str]:
     if not uri or "your-instance" in uri:
         raise ValueError("NEO4J_URI is missing or still set to placeholder in .env.")
     if not username or not password or "your_neo4j_password" in password:
-        raise ValueError("NEO4J_USERNAME / NEO4J_PASSWORD are missing or still placeholders in .env.")
+        raise ValueError(
+            "NEO4J_USERNAME / NEO4J_PASSWORD are missing or still placeholders in .env."
+        )
     return uri, username, password, database
 
 

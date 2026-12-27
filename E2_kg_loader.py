@@ -36,10 +36,16 @@ def make_doc_id(title: str, link: str) -> str:
 
 def infer_department_from_page(page_title: str, source_url: str) -> str:
     if page_title:
-        cleaned = re.sub(r"[-|]\s*Government of Tamil Nadu.*", "", page_title, flags=re.I).strip()
+        cleaned = re.sub(
+            r"[-|]\s*Government of Tamil Nadu.*", "", page_title, flags=re.I
+        ).strip()
         if cleaned and len(cleaned) > 3:
             return cleaned
-    return f"Tamil Nadu Department ({source_url})" if source_url else "Tamil Nadu Government"
+    return (
+        f"Tamil Nadu Department ({source_url})"
+        if source_url
+        else "Tamil Nadu Government"
+    )
 
 
 def load_scheme_documents(
@@ -62,7 +68,9 @@ def load_scheme_documents(
     for idx, rec in enumerate(payload.get("records", [])):
         title = clean_whitespace(rec.get("title", ""))
         details = clean_whitespace(rec.get("details", ""))
-        links = [u.strip() for u in rec.get("links", []) if isinstance(u, str) and u.strip()]
+        links = [
+            u.strip() for u in rec.get("links", []) if isinstance(u, str) and u.strip()
+        ]
         primary_link = links[0] if links else ""
 
         if not title:
